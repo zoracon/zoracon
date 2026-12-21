@@ -1,7 +1,9 @@
 # Hi, I'm Alexis.
 
 # 💻 Currently
-OSS Management @ EFF and sometimes Android security researcher
+OSS Management @ EFF
+
+Open Source and Product Security
 
 # Contact
 - 📫 How to reach me: zoracon@pm.me
